@@ -1,4 +1,4 @@
-# Informe 3S · 21/12/2026 15:30
+# Informe 3S · 24/12/2026 14:00
 
 ## Escenario semanal
 
@@ -6,19 +6,19 @@
 
 | Método | Error medio | Acierto top 10 | Mejora vs campeón anterior (IC 90%) |
 |---|---|---|---|
-| Promedio reciente | 1.79 | 56% | -2.5% a -1.3% |
-| Igual que hace un año | 2.56 | 39% | -48.3% a -42.5% |
+| Promedio reciente | 1.79 | 56% | -2.6% a -1.3% |
+| Igual que hace un año | 2.56 | 39% | -48.3% a -42.6% |
 | Modelo: historia | 1.77 | 55% | -1.2% a -0.0% |
-| Modelo: + calendario y oscuridad | 1.77 | 56% | -0.9% a -0.3% |
-| Modelo: + otros delitos | 1.77 | 56% | -1.1% a -0.4% |
-| Modelo: + escalada | 1.78 | 56% | -1.2% a -0.5% |
-| Modelo: + reclamos del barrio | 1.76 | 56% | -0.4% a +0.1% |
+| Modelo: + calendario y oscuridad | 1.77 | 56% | -1.0% a -0.3% |
+| Modelo: + otros delitos | 1.77 | 56% | -1.1% a -0.5% |
+| Modelo: + escalada | 1.78 | 56% | -1.2% a -0.6% |
+| Modelo: + reclamos del barrio | 1.76 | 56% | -0.4% a +0.0% |
 | Modelo: + clima | 1.76 | 57% | — |
 
 **Techo de predicción:** aunque se conociera la tasa real de cada barrio, el azar dejaría un error de 1.54 (el campeón tiene 1.76). Ni un modelo perfecto podría reducir el error más de un 13% a esta escala.
 
 
-**Barrios con más rapiñas esperadas (2026-10-04):** Casavalle (14.1), Peñarol, Lavalleja (10.8), Union (9.7), Malvin Norte (9.2), Nuevo Paris (9.2), La Paloma, Tomkinson (8.7), Colon Centro Y Noroeste (8.7), Manga, Toledo Chico (8.4), Paso De La Arena (7.8), Pta. Rieles, Bella Italia (7.0)
+**Barrios con más rapiñas esperadas (2026-10-04):** Casavalle (14.1), Peñarol, Lavalleja (11.0), Union (9.6), Malvin Norte (9.4), Nuevo Paris (9.2), Colon Centro Y Noroeste (8.7), La Paloma, Tomkinson (8.6), Manga, Toledo Chico (8.3), Paso De La Arena (7.8), Pta. Rieles, Bella Italia (7.2)
 
 ## Escenario trimestral
 
@@ -33,7 +33,7 @@
 | Modelo: + otros delitos | 16.62 | 76% | -4.7% a +3.5% |
 | Modelo: + escalada | 16.60 | 76% | -4.5% a +3.5% |
 | Modelo: + reclamos del barrio | 16.53 | 78% | -3.7% a +3.4% |
-| Modelo: + clima | 16.53 | 79% | -4.4% a +4.0% |
+| Modelo: + clima | 16.58 | 79% | -4.6% a +3.6% |
 
 **Techo de predicción:** aunque se conociera la tasa real de cada barrio, el azar dejaría un error de 6.59 (el campeón tiene 16.52). Ni un modelo perfecto podría reducir el error más de un 60% a esta escala.
 
